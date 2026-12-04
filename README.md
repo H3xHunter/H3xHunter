@@ -34,9 +34,10 @@ CTF
 
 ## Quest Board
 
-**[MH4U Set Builder](https://github.com/H3xHunter/MH4U-Set-Builder)** · [live](https://h3xhunter.github.io/MH4U-Set-Builder/)
-A static, client-side buildcrafting tool for Monster Hunter 4 Ultimate, hosted on GitHub Pages.
+**[MH4U Set Builder](https://github.com/H3xHunter/MH4U-Set-Builder)** · [live](https://h3xhunter.github.io/MH4U-Set-Builder/)  ·  A static, client-side buildcrafting tool for Monster Hunter 4 Ultimate, hosted on GitHub Pages.
 `TypeScript` · `React` · `Vite` · `Tailwind` · `Python`
+
+**[DOOM'nt](https://github.com/H3xHunter/DOOMnt-EBadge)**  · DOOM-style raycaster shooting gallery for the JieLi AC707N e-badge, running in about 18 KB of RAM. Built on [Electronic Cats' badge firmware research](https://github.com/ElectronicCats/jieli-ble-badge-research) for their challenge on the DragonJAR-Con event. `C` · `Python`
 
 More gear on the way. Security and agent projects will land here as they ship.
 
