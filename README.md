@@ -8,7 +8,7 @@
 
 ## Field notes
 
-I build software and break it for fun. CTFs and labs are where I learn; tooling is where I put what I learn. Lately I'm digging into how and where AI agents fail and how to make them harder to abuse.
+I build software and break it for fun. Lately I'm digging into how and where AI agents fail and how to make them harder to abuse.
 
 | Guild card | H3xHunter |
 | :-- | :-- |
